@@ -70,8 +70,8 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
       </a>
     </td>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/dark/artist-mac-miller.png">
-        <img src="assets/screenshots/dark/artist-mac-miller.png" width="200" alt="Mac Miller artist page in Dark Mode">
+      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/dark/artist-pearl-jam.png">
+        <img src="assets/screenshots/dark/artist-pearl-jam.png" width="200" alt="Pearl Jam artist page with portrait and logo in Dark Mode">
       </a>
     </td>
     <td align="center">
@@ -97,8 +97,8 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
       </a>
     </td>
     <td align="center">
-      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/light/artist-mac-miller.png">
-        <img src="assets/screenshots/light/artist-mac-miller.png" width="200" alt="Mac Miller artist page in Light Mode">
+      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/light/artist-pearl-jam.png">
+        <img src="assets/screenshots/light/artist-pearl-jam.png" width="200" alt="Pearl Jam artist page with portrait and logo in Light Mode">
       </a>
     </td>
     <td align="center">
@@ -160,7 +160,7 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - **Offline Mode**
   - See only your downloads, with Offline Mode activating automatically when you’re offline
   - Turn it on manually from Home, Library, or Search when you want to minimize data usage
-  - Badges in Home, Library, Search, and artist pages let you know when it’s active
+  - Badges in everywhere across the app to let you know when it’s active
   - Offline playback
     - Lyrics are downloaded with their songs and remain available in Offline Mode, including karaoke lyrics when available
     - Albums remain fully browsable with their editorial notes and complete track lists, while unavailable songs appear dimmed
@@ -173,6 +173,7 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
   - Ask Siri to play songs, albums, playlists, artists, and genres, shuffle your library, or start Song Radio
   - “Shuffle Favorites” shortcut available through Siri, Shortcuts, and Spotlight
 - **Artist pages**
+  - Logos for supported artists with immersive portraits blending into the background
   - Albums organized by release type
   - Appears On section for albums where the artist is featured
   - Similar Artists section
@@ -209,6 +210,7 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - [ ] Spotlight integration
 - [ ] Recommendations
 
+- [x] Artist logos
 - [x] Library pins
 - [x] Artwork themes
 - [x] Storage management
