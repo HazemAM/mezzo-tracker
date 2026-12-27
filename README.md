@@ -148,6 +148,8 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - **Home**
   - Personalized shelves for recently played, recently added, frequently played, and random music
   - Quick access to favorite albums, songs, and artists
+- **Listening history**
+  - Open History from Home or Library to browse past listens grouped by day
 - **Search**
   - Universal search across your entire library, with a top result to jump to
   - Search only in parts of your library, or search directly in a playlist or album
@@ -160,14 +162,16 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - **Offline Mode**
   - See only your downloads, with Offline Mode activating automatically when you’re offline
   - Turn it on manually from Home, Library, or Search when you want to minimize data usage
-  - Badges in everywhere across the app to let you know when it’s active
-  - Offline playback
-    - Lyrics are downloaded with their songs and remain available in Offline Mode, including karaoke lyrics when available
-    - Albums remain fully browsable with their editorial notes and complete track lists, while unavailable songs appear dimmed
-    - Every artist credited on a downloaded song or album remains browsable, including their biographies, Favorite Songs, Appears On and Similar Artists sections
-  - Offline Library
-    - Browse and locally search downloaded songs, albums, artists, playlists, and genres
-    - Filter your downloads by favorites, sort the results, and shuffle across your full downloaded collection
+  - Badges everywhere across the app let you know when it’s active
+  - Favorite/unfavorite songs, albums, and artists while offline, synced automatically when back online
+  - Offline listens automatically sync when you’re back online, keeping the original time of each listen
+- **Offline playback**
+  - Lyrics are downloaded with their songs and remain available in Offline Mode, including karaoke lyrics when available
+  - Albums remain fully browsable with their editorial notes and complete track lists, while unavailable songs appear dimmed
+  - Every artist credited on a downloaded song or album remains browsable, including their biographies, Favorite Songs, Appears On and Similar Artists sections
+- **Offline Library**
+  - Browse and locally search downloaded songs, albums, artists, playlists, and genres
+  - Filter your downloads by favorites, sort the results, and shuffle across your full downloaded collection
 - **Siri & Shortcuts**
   - Lock Screen suggestions for recent listening sessions, including Favorites, Downloads, and Song Radio
   - Ask Siri to play songs, albums, playlists, artists, and genres, shuffle your library, or start Song Radio
@@ -176,6 +180,7 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
   - Logos for supported artists with immersive portraits blending into the background
   - Albums organized by release type
   - Appears On section for albums where the artist is featured
+  - Favorite Songs section and an optional Popular Songs section
   - Similar Artists section
 - **Queue system**
   - Swipe on a song anywhere to add it to the queue, swipe in the queue to remove it
@@ -210,6 +215,8 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - [ ] Spotlight integration
 - [ ] Recommendations
 
+- [x] Listening history
+- [x] Sync offline listens & favorites
 - [x] Artist logos
 - [x] Library pins
 - [x] Artwork themes
