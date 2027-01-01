@@ -14,7 +14,7 @@
 
 Mezzo is a native music player app for self-hosted music servers.
 
-Currently available for iPhone, with support for Navidrome and other Subsonic-compatible servers.
+Available on iPhone with CarPlay support. Works with Navidrome and other Subsonic-compatible servers.
 
 > [!TIP]
 > The app is in active development, and is currently available to test through TestFlight.
@@ -122,6 +122,15 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
   - Interactive lyrics UI
   - Swipe down on the seek bar to jump between lyric lines
   - Lyrics are downloaded with their songs and remain available in Offline Mode, including karaoke lyrics when available
+- **CarPlay**
+  - Browse Home, your Library, and your pins on your car’s display
+  - Library filters and sorting stay in sync between iPhone and CarPlay
+  - Ask Siri to play music from the Search tab
+  - Shuffle your library, downloads, or favorites from Home
+  - Play or shuffle just your favorite songs from an album or playlist
+  - Favorite songs, toggle Shuffle and Repeat, or start Song Radio from the player screen
+  - Jump to upcoming songs in Queue, including Autoplay and Song Radio recommendations
+  - Browse and play your downloads in Offline Mode
 - **Animated artworks**
   - Animated covers for supported albums on album pages, in the player, and on the Lock Screen
   - No special server setup is needed, animated artworks don’t need to be stored on your server
@@ -149,7 +158,8 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
   - Personalized shelves for recently played, recently added, frequently played, and random music
   - Quick access to favorite albums, songs, and artists
 - **Listening history**
-  - Open History from Home or Library to browse past listens grouped by day
+  - Open History from Home, Library, or Queue to browse past listens grouped by day
+  - Swipe on a song in History to add it back to the Queue or favorite it
 - **Search**
   - Universal search across your entire library, with a top result to jump to
   - Search only in parts of your library, or search directly in a playlist or album
@@ -175,6 +185,7 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 - **Siri & Shortcuts**
   - Lock Screen suggestions for recent listening sessions, including Favorites, Downloads, and Song Radio
   - Ask Siri to play songs, albums, playlists, artists, and genres, shuffle your library, or start Song Radio
+  - Siri recognizes aliases for artist names, album titles, and song titles, both online and offline, for multi-language setups
   - “Shuffle Favorites” shortcut available through Siri, Shortcuts, and Spotlight
 - **Artist pages**
   - Logos for supported artists with immersive portraits blending into the background
@@ -189,11 +200,11 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
   - Add songs to one or multiple playlists, with duplicate song detection
   - Remove songs directly by swiping on them
 - **Album editorial notes**
-    - Available through compatible server plugins, including [Navidrome’s official Apple Music plugin](https://github.com/navidrome/apple-music-plugin)
-    - Supports text formatting (e.g. bold, italic)
+  - Available through compatible server plugins, including [Navidrome’s official Apple Music plugin](https://github.com/navidrome/apple-music-plugin)
+  - Supports text formatting (e.g. bold, italic)
 - **Library browsing**
   - Browse your library by albums, artists, songs, playlists, and genres, with multiple sort options
-  - Filter by favorites with search and shuffle support
+  - Filter by favorites, downloads, or both, then search or shuffle the results
 - **Library pins**
   - Pin albums, artists, and playlists to your Library
   - Reorder pinned items by dragging and dropping
@@ -211,10 +222,10 @@ Currently available for iPhone, with support for Navidrome and other Subsonic-co
 ## Planned features
 
 - [ ] Creating new playlists
-- [ ] CarPlay support
 - [ ] Spotlight integration
 - [ ] Recommendations
 
+- [x] CarPlay support
 - [x] Listening history
 - [x] Sync offline listens & favorites
 - [x] Artist logos
