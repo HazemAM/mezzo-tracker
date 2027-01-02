@@ -47,6 +47,7 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
       Visualizer
     </td>
   </tr>
+  <!--
   <tr>
     <td align="center">
       <a href="https://github.com/user-attachments/assets/195926c6-b056-4780-8993-fb5cd2f888ad">
@@ -56,6 +57,7 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
       Offline Mode
     </td>
   </tr>
+  -->
 </table>
 
 ## Screenshots
@@ -77,6 +79,13 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
     <td align="center">
       <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/dark/player-enough.png">
         <img src="assets/screenshots/dark/player-enough.png" width="200" alt="Enough in Now Playing with enlarged artwork in Dark Mode">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/dark/library.png">
+        <img src="assets/screenshots/dark/library.png" width="200" alt="Library with Liquid Glass buttons and pinned albums and artists in Dark Mode">
       </a>
     </td>
     <td align="center">
@@ -104,6 +113,13 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
     <td align="center">
       <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/light/player-enough.png">
         <img src="assets/screenshots/light/player-enough.png" width="200" alt="Enough in Now Playing with enlarged artwork in Light Mode">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://raw.githubusercontent.com/HazemAM/mezzo-tracker/main/assets/screenshots/light/library.png">
+        <img src="assets/screenshots/light/library.png" width="200" alt="Library with Liquid Glass buttons and pinned albums and artists in Light Mode">
       </a>
     </td>
     <td align="center">
@@ -229,6 +245,10 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
 - [x] Listening history
 - [x] Sync offline listens & favorites
 - [x] Artist logos
+
+<details>
+<summary>Earlier completed features</summary>
+
 - [x] Library pins
 - [x] Artwork themes
 - [x] Storage management
@@ -241,6 +261,8 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
 - [x] Playlist management
 - [x] Shuffle & repeat modes
 - [x] Search
+
+</details>
 
 > [!TIP]
 > Want to see what’s being added in every update? Visit [**Releases**](https://github.com/HazemAM/mezzo-tracker/releases).
