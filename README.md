@@ -47,17 +47,15 @@ Available on iPhone with CarPlay support. Works with Navidrome and other Subsoni
       Visualizer
     </td>
   </tr>
-  <!--
   <tr>
     <td align="center">
-      <a href="https://github.com/user-attachments/assets/195926c6-b056-4780-8993-fb5cd2f888ad">
+      <a href="https://github.com/user-attachments/assets/e7fd7db7-cbd4-43ef-b2d0-0700f1c12243">
         <img src="assets/videos/offline-mode.jpg" width="200" alt="Offline Mode video preview">
       </a>
       <br>
       Offline Mode
     </td>
   </tr>
-  -->
 </table>
 
 ## Screenshots
